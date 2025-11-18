@@ -1,0 +1,10 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-QSPVIV1.BancoDB"
+  DTS:DTSID="{1BDC9EFB-98FD-4B1C-B240-41F67049A3BB}"
+  DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=DESKTOP-QSPVIV1;Initial Catalog=BancoDB;Integrated Security=True;Application Name=SSIS-transaccionETL-{1BDC9EFB-98FD-4B1C-B240-41F67049A3BB}DESKTOP-QSPVIV1.BancoDB;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
